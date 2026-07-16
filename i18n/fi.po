@@ -1,0 +1,59 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* matomo_analytics_sale
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260630\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-16 06:35+0000\n"
+"PO-Revision-Date: 2026-07-16 06:35+0000\n"
+"Last-Translator: \n"
+"Language-Team: Finnish\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: matomo_analytics_sale
+#: model:ir.model,name:matomo_analytics_sale.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: matomo_analytics_sale
+#: model:ir.model.fields,field_description:matomo_analytics_sale.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:matomo_analytics_sale.field_website__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: matomo_analytics_sale
+#: model:ir.model.fields,field_description:matomo_analytics_sale.field_res_config_settings__id
+#: model:ir.model.fields,field_description:matomo_analytics_sale.field_website__id
+msgid "ID"
+msgstr ""
+
+#. module: matomo_analytics_sale
+#: model:ir.model.fields,help:matomo_analytics_sale.field_res_config_settings__matomo_dimension_pricelist
+#: model:ir.model.fields,help:matomo_analytics_sale.field_website__matomo_dimension_pricelist
+msgid ""
+"Matomo custom dimension ID (visit scope) to receive the pricelist the "
+"visitor is being quoted, so reports can be split by price tier. 0 disables "
+"it."
+msgstr "Mukautetun Matomo-dimension tunnus (käynnin laajuus), joka vastaanottaa kävijälle tarjottavan hinnaston, jotta raportit voidaan jakaa hintatasoittain. 0 poistaa sen käytöstä."
+
+#. module: matomo_analytics_sale
+#: model_terms:ir.ui.view,arch_db:matomo_analytics_sale.res_config_settings_view_form
+msgid "Pricelist"
+msgstr "Hinnasto"
+
+#. module: matomo_analytics_sale
+#: model:ir.model.fields,field_description:matomo_analytics_sale.field_res_config_settings__matomo_dimension_pricelist
+#: model:ir.model.fields,field_description:matomo_analytics_sale.field_website__matomo_dimension_pricelist
+msgid "Pricelist dimension"
+msgstr "Hinnaston dimensio"
+
+#. module: matomo_analytics_sale
+#: model:ir.model,name:matomo_analytics_sale.model_website
+msgid "Website"
+msgstr ""
